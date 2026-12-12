@@ -12,6 +12,7 @@
   },
   "scripts": {
     "test": "node --test",
+    "check:readme": "node scripts/check-readme-commands.mjs",
     "demo": "node examples/demo.mjs",
     "lint": "node --check src/index.mjs && node --check src/cli.mjs && node --check src/analyze.mjs && node --check src/survival.mjs && node --check src/accounting.mjs && node --check src/recover.mjs && node --check src/gate.mjs && node --check src/export.mjs && node --check scripts/check-rules-sync.mjs",
     "check:rules": "node scripts/check-rules-sync.mjs",
