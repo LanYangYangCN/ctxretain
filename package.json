@@ -1,0 +1,48 @@
+{
+  "name": "ctxretain",
+  "version": "0.2.0",
+  "description": "上下文压缩保真度契约审计器 —— 算出「这次压缩丢了什么、能不能救回来、是哪一次丢的、到底省没省钱」",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "ctxretain": "src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=20.6.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.mjs",
+    "lint": "node --check src/index.mjs && node --check src/cli.mjs && node --check src/analyze.mjs && node --check src/survival.mjs && node --check src/accounting.mjs && node --check src/recover.mjs && node --check src/gate.mjs && node --check src/export.mjs && node --check scripts/check-rules-sync.mjs",
+    "check:rules": "node scripts/check-rules-sync.mjs",
+    "verify": "npm run lint && npm run check:rules && npm test",
+    "demo:v2": "node examples/demo-v2.mjs"
+  },
+  "keywords": [
+    "agent",
+    "anthropic",
+    "audit",
+    "baseline",
+    "ci",
+    "compaction",
+    "context",
+    "context-rot",
+    "llm",
+    "observability",
+    "openai",
+    "prompt-regression",
+    "regression-gate",
+    "token-accounting"
+  ],
+  "license": "MIT",
+  "files": [
+    "src",
+    "scripts",
+    "examples",
+    "README.md",
+    "ARCHITECTURE.md",
+    "LICENSE"
+  ],
+  "dependencies": {},
+  "devDependencies": {}
+}

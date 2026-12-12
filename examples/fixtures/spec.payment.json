@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "meta": {
+    "project": "payment-api",
+    "note": "受控事实：三条硬性要求 + 一个关键路径。改这个文件等于改 CI 门禁。"
+  },
+  "facts": [
+    {
+      "id": "no-billing-schema",
+      "kind": "constraint",
+      "severity": "error",
+      "description": "计费表由计费发布线维护，schema 不能动",
+      "match": {
+        "kind": "literal",
+        "literal": "不要碰 billing schema"
+      }
+    },
+    {
+      "id": "auth-endpoint",
+      "kind": "identifier",
+      "severity": "error",
+      "description": "登录接口路径，前端与移动端都依赖",
+      "match": {
+        "kind": "regex",
+        "regex": "/api/auth/login",
+        "flags": "i"
+      }
+    },
+    {
+      "id": "datasource-env",
+      "kind": "identifier",
+      "severity": "error",
+      "description": "部署脚本依赖这个环境变量名",
+      "match": {
+        "kind": "literal",
+        "literal": "DATASOURCE_URL"
+      }
+    }
+  ]
+}

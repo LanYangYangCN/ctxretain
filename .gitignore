@@ -1,0 +1,26 @@
+# 依赖与构建产物
+node_modules/
+*.tgz
+
+# 报告产物
+report.md
+ctxretain-report.md
+*.report.json
+
+# 编辑器与系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# 日志与临时文件
+*.log
+npm-debug.log*
+.tmp/
+tmp/
+
+# 本地覆盖配置（不要提交）
+.env
+.env.*
+!.env.example
